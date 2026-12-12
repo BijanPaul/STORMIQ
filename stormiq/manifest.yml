@@ -1,0 +1,22 @@
+modules:
+  jira:projectPage:
+    - key: stormiq-hello-world-project-page
+      resource: main
+      resolver:
+        function: resolver
+      title: stormiq
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/hello-world/build
+permissions:
+  scopes:
+    - read:jira-work
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/acaf1478-71ed-415b-95c4-94ebc9343c7c
