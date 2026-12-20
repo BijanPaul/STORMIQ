@@ -1,10 +1,8 @@
-# STORMIQ -- where intelligent thinking meets meaningful innovation. We transform creative ideas into smart, practical solutions that make a difference in the real world.
-
 # ⚡ STORMIQ
 
-### Think Smart. Build Smarter.
+### where intelligent thinking meets meaningful innovation. We transform creative ideas into smart, practical solutions that make a difference in the real world..
 
-STORMIQ is an innovative technology project focused on building smart, practical, and user-friendly digital solutions. It aims to combine technology, creativity, and problem-solving to address real-world challenges.
+**STORMIQ** is an innovative technology project focused on building smart, practical, and user-friendly digital solutions. It aims to combine technology, creativity, and problem-solving to address real-world challenges.
 
 ## 🚀 About the Project
 
