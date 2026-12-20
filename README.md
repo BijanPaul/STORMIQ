@@ -64,4 +64,4 @@ This project is developed for educational and innovation purposes.
 
 ### 💡 Think Different. Innovate Together.
 
-**StromeIQ — Turning Ideas into Innovation.**
+**STORMIQ — Turning Ideas into Innovation.**
